@@ -124,5 +124,16 @@
     "phone": "0796645834",
     "email": "davina645@gmail.com",
     "address": "usiu"
+  },
+  {
+    "id": "136c99ff-c959-430c-81e3-b73de2535bb3",
+    "name": "Destin Mokonzi Mazoma",
+    "age": "20",
+    "dob": "2000-01-12",
+    "marital_status": "single",
+    "gender": "male",
+    "phone": "0742771711",
+    "email": "mokonzidestin@icloud.com",
+    "address": "Usiu.road"
   }
 ]
